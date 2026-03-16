@@ -1,0 +1,40 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Data files (too large for git)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+
+# Model files (can be large)
+models/*.pkl
+models/*.joblib
+
+# Output files
+outputs/figures/*.png
+outputs/figures/*.jpg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
